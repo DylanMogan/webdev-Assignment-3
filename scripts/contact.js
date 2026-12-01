@@ -9,6 +9,8 @@ let submitButton = document
 
 function submit() {
   let contactPage = document.getElementById("contact-page");
+  contactPage.innerHTML = "Thank you for your message";
+  contactPage.style.fontSize = "24px";
 }
 
 // hint: you can change the style of an
