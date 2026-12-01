@@ -181,23 +181,56 @@ footer {
     ?- the contents of the booking-page will 
     be 600px wide, and all content centered 
     within the available space.
-    - text will have a size of 18px.
-    - there will be 12px of space below the day-selectors,
+    x- text will have a size of 18px.
+    x- there will be 12px of space below the day-selectors,
      and 20px of space between each list item. List items are 60px wide.
-    - List items & the small-button elements will have a solid black border that is 1px wide. Small-buttons will also have 5px of space between the border and the content.
-    - items tagged with .top-margin will have 24 px of space above, and 12px of space below.
-    - the "clear days" button will be 200px wide.
-    - any element tagged with the .clicked class will turn mustard yellow. **This will be very important for your JavaScript.**
+    x- List items & the small-button elements will
+     have a solid black border that is 1px wide. 
+     Small-buttons will also have 5px of space 
+     between the border and the content.
+
+    x- items tagged with .top-margin will have 24 px of space above, and 12px of space below.
+    x- the "clear days" button will be 200px wide.
+    x- any element tagged with the .clicked class will turn mustard yellow. **This will be very important for your JavaScript.**
     - all items within the page will be centered within their available space.
 
 */
 .booking-page {
   width: 600px;
-  align-content: center;
   font-size: 18px;
+
+  margin: auto;
+  margin-bottom: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
-.booking-page .day-selectors {
+.booking-page .day-selector {
   margin-bottom: 12px;
+}
+.booking-page .day-selector li {
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 60px;
+  text-align: center;
+}
+.booking-page li,
+.booking-page .small-button {
+  border: solid black 1px;
+}
+.booking-page .small-button {
+  padding: 3px;
+}
+.booking-page .top-margin {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+.booking-page .clear-button {
+  width: 200px;
+}
+.booking-page .clicked {
+  color: #e5af42;
 }
 
 /************* contact page *************/
