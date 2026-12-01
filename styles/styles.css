@@ -288,4 +288,6 @@ footer {
 .contact .fake-button {
   width: 306px;
   margin-left: 174px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
